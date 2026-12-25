@@ -1,52 +1,145 @@
-# 🖖 Hey dev!
+# I build software that makes other people’s lives easier
 
-I'm a full stack JS/TS developer!
+**Yannick Grenier** · Full-stack JS/TS developer
 
-I've been studying IT since 2018 and working since 2023 @ <a href="https://www.idealsystems.be/">Ideal Systems</a>, during all this time I've worked with diverse types of projects like web, app and backend programming with different tech stacks.
+What made me fall in love with development is getting to be creative while making things that help other people. I love sharing what I know.
 
-What made me fall in love with development is the capability to create intresting stuff that make other lives easier.
-Trough development I can also express my creativity trough the stuff I make.
+**[yannickgrenier.dev](https://yannickgrenier.dev/)** · [LinkedIn](https://www.linkedin.com/in/yannickgrenier/)
 
-## 👨🏻‍💻 About me
+## Tech I’ve worked with
 
-<br>
+### Languages
 
-- 🌎 I'm from Belgium
-- 👾 Love sharing knowledge
-- 🍜 Gymrat & Foodie
-- 📧 Reach me via yannick.grenier@hotmail.be
+![TypeScript](tech/typescript.svg)
+![JavaScript](tech/javascript.svg)
+![HTML](tech/html.svg)
+![CSS](tech/css.svg)
+![C#](tech/csharp.svg)
+![PHP](tech/php.svg)
+![Python](tech/python.svg)
+![Rust](tech/rust.svg)
+![SQL](tech/sql.svg)
 
-<br>
+### Front end
 
-## 💻 Tech stack
+![React](tech/react.svg)
+![Astro](tech/astro.svg)
+![Vite](tech/vite.svg)
+![React Query](tech/react-query.svg)
+![Redux](tech/redux.svg)
+![Zustand](tech/zustand.svg)
+![XState Store](tech/xstate-store.svg)
+![TanStack Router](tech/tanstack-router.svg)
+![TanStack Table](tech/tanstack-table.svg)
+![TanStack Form](tech/tanstack-form.svg)
+![React Router](tech/react-router.svg)
+![React Hook Form](tech/react-hook-form.svg)
+![Zod](tech/zod.svg)
+![Immer](tech/immer.svg)
+![Tailwind CSS](tech/tailwind-css.svg)
+![shadcn/ui](tech/shadcn-ui.svg)
+![Radix UI](tech/radix-ui.svg)
+![Material UI](tech/material-ui.svg)
+![Bootstrap](tech/bootstrap.svg)
+![jQuery](tech/jquery.svg)
+![Lucide](tech/lucide.svg)
+![dnd kit](tech/dnd-kit.svg)
+![Recharts](tech/recharts.svg)
+![Chart.js](tech/chart-js.svg)
+![D3](tech/d3.svg)
+![PWA](tech/pwa.svg)
+![Workbox](tech/workbox.svg)
 
-<div style="display: flex; gap: 12; max-width: 400">
-  <img src="/images/html5.svg" width="50" title="HTML5" alt="HTML5 Icon"/>
-  <img src="/images/css3.svg" width="50" title="CSS" alt="CSS Icon"/>
-  <img src="/images/javascript.svg" width="50" title="JS" alt="JS Icon"/>
-  <img src="/images/reactjs.svg" width="50" title="ReactJS" alt="ReactJS Icon"/>
-  <img src="/images/vitejs.svg" width="50" title="Vite" alt="Vite Icon"/>
-  <img src="/images/react-native.svg" width="50" title="React Native" alt="React Native Icon"/>
-  <img src="/images/typescript.svg" width="50" title="TypeScript" alt="TypeScript Icon"/>
-  <img src="/images/csharp.svg" width="50" title="C#" alt="C# Icon"/>
-  <img src="/images/materialui.svg" width="50" title="Material UI" alt="Material UI Icon"/>
-  <img src="/images/tailwind.svg" width="50" title="Tailwind" alt="Tailwind Icon"/>
-  <img src="/images/redux.svg" width="50" title="Redux" alt="Redux Icon"/>
-  <img src="/images/mysql.svg" width="50" title="Firebase" alt="Firebase Icon"/>
-  <img src="/images/aws.svg" width="50" title="AWS" alt="AWS Icon"/>
-  <img src="/images/python.svg" width="50" title="Python" alt="Python Icon"/>
-  <img src="/images/reactquery.svg" width="50" title="React Query" alt="React Query Icon"/>
-  <img src="/images/zustand.svg" width="50" title="Zustand" alt="Zustand Icon"/>
-  <img src="/images/shadcn.svg" width="50" title="Shadcn" alt="Shadcn Icon"/>
-</div>
+### Mobile
 
-<br>
-<br>
+![React Native](tech/react-native.svg)
+![Expo](tech/expo.svg)
+![Expo Router](tech/expo-router.svg)
+![Reanimated](tech/reanimated.svg)
+![Gesture Handler](tech/gesture-handler.svg)
+![React Navigation](tech/react-navigation.svg)
+![Unistyles](tech/unistyles.svg)
+![MMKV](tech/mmkv.svg)
+![iOS](tech/ios.svg)
+![Android](tech/android.svg)
+![Xcode](tech/xcode.svg)
+![Cordova](tech/cordova.svg)
+![Push notifications](tech/push-notifications.svg)
+![RevenueCat](tech/revenuecat.svg)
 
-<p align="center" > 
-  <i>Thanks for passing by</i><br><br>
-  <i>Feel free to connect with me</i><br><br>
-  <a href="https://www.linkedin.com/in/yannickgrenier/">
-  <code><img alt="My linkedin" width="32" src="./images/linkedin.svg" /></code>
-</a>
-</p>
+### Back end
+
+![Node.js](tech/node-js.svg)
+![Bun](tech/bun.svg)
+![Elysia](tech/elysia.svg)
+![Express](tech/express.svg)
+![Hono](tech/hono.svg)
+![Effect](tech/effect.svg)
+![ASP.NET Core](tech/asp-net-core.svg)
+![Entity Framework](tech/entity-framework.svg)
+![NHibernate](tech/nhibernate.svg)
+![SignalR](tech/signalr.svg)
+![MediatR](tech/mediatr.svg)
+![Swagger](tech/swagger.svg)
+![WebSocket](tech/websocket.svg)
+![WebRTC](tech/webrtc.svg)
+![SIP](tech/sip.svg)
+![Axios](tech/axios.svg)
+![Wretch](tech/wretch.svg)
+![Stripe](tech/stripe.svg)
+![Clerk](tech/clerk.svg)
+![Resend](tech/resend.svg)
+![React Email](tech/react-email.svg)
+
+### Data
+
+![PostgreSQL](tech/postgresql.svg)
+![Drizzle](tech/drizzle.svg)
+![Supabase](tech/supabase.svg)
+![Firebase](tech/firebase.svg)
+![SQLite](tech/sqlite.svg)
+![SQL Server](tech/sql-server.svg)
+![Redis](tech/redis.svg)
+![Sanity](tech/sanity.svg)
+![GROQ](tech/groq.svg)
+![Jupyter](tech/jupyter.svg)
+
+### Cloud
+
+![AWS](tech/aws.svg)
+![Azure](tech/azure.svg)
+![Docker](tech/docker.svg)
+![Railway](tech/railway.svg)
+![Caddy](tech/caddy.svg)
+![GitHub Actions](tech/github-actions.svg)
+
+### Testing and tooling
+
+![Vitest](tech/vitest.svg)
+![Jest](tech/jest.svg)
+![Playwright](tech/playwright.svg)
+![Testing Library](tech/testing-library.svg)
+![xUnit](tech/xunit.svg)
+![Moq](tech/moq.svg)
+![BenchmarkDotNet](tech/benchmarkdotnet.svg)
+![Lighthouse](tech/lighthouse.svg)
+![Git](tech/git.svg)
+![GitHub](tech/github.svg)
+![pnpm](tech/pnpm.svg)
+![Turborepo](tech/turborepo.svg)
+![webpack](tech/webpack.svg)
+![Babel](tech/babel.svg)
+![PostCSS](tech/postcss.svg)
+![oxlint](tech/oxlint.svg)
+![oxfmt](tech/oxfmt.svg)
+![ESLint](tech/eslint.svg)
+![Stylelint](tech/stylelint.svg)
+![Prettier](tech/prettier.svg)
+![Biome](tech/biome.svg)
+![fallow](tech/fallow.svg)
+![lefthook](tech/lefthook.svg)
+![Figma](tech/figma.svg)
+![Postman](tech/postman.svg)
+![VS Code](tech/vs-code.svg)
+![Claude Code](tech/claude-code.svg)
+![T3 Code](tech/t3-code.svg)
